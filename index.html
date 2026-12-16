@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FPS Boost – tweaky pro Fortnite</title>
+<meta name="description" content="Tweaky pro Fortnite: LowPC, Lite a Insane. Jednoduchá aplikace, vše jde vrátit zpět.">
+<style>
+  :root{--bg:#0b0d12;--card:#141824;--line:#232a3b;--text:#e8ecf5;--muted:#8d97ad;--accent:#4f8cff;--accent2:#7c5cff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Segoe UI,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.5px}
+  .logo span{color:var(--accent)}
+  .btn{display:inline-block;padding:12px 22px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text)}
+  .hero{text-align:center;padding:70px 0 50px}
+  .hero h1{font-size:clamp(32px,6vw,56px);margin:0 0 14px;line-height:1.1}
+  .hero h1 span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);font-size:18px;max-width:600px;margin:0 auto 28px}
+  h2{text-align:center;font-size:30px;margin:60px 0 10px}
+  .sub{text-align:center;color:var(--muted);margin:0 auto 34px;max-width:560px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+  .card.pop{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 10px 40px rgba(79,140,255,.15)}
+  .tag{font-size:12px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:1px}
+  .card h3{margin:6px 0 4px;font-size:26px}
+  .price{font-size:34px;font-weight:800;margin:8px 0 4px}
+  .price small{font-size:14px;color:var(--muted);font-weight:400}
+  .desc{color:var(--muted);margin:0 0 14px}
+  ul{list-style:none;padding:0;margin:0 0 22px;flex:1}
+  li{padding:6px 0 6px 26px;position:relative;font-size:15px}
+  li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+  .steps{counter-reset:s;max-width:700px;margin:0 auto;padding:0;list-style:none}
+  .steps li{counter-increment:s;padding:14px 0 14px 54px;border-bottom:1px solid var(--line)}
+  .steps li::before{content:counter(s);background:var(--card);border:1px solid var(--line);color:var(--accent);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;top:10px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0 auto 10px;max-width:700px}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin:10px 0 0}
+  .note{max-width:700px;margin:26px auto 0;color:var(--muted);font-size:14px;text-align:center}
+  footer{margin-top:70px;padding:30px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">FPS<span>Boost</span></div>
+    <a class="btn ghost" href="#ceny">Ceník</a>
+  </header>
+
+  <section class="hero">
+    <h1>Plynulejší Fortnite.<br><span>Bez zbytečných kliknutí.</span></h1>
+    <p>Jednoduchá aplikace, která upraví nastavení Windows a Fortnite za tebe. Vybereš profil, klikneš a hotovo. Kdykoliv to můžeš vrátit zpět.</p>
+    <a class="btn" href="#ceny">Vybrat balíček</a>
+  </section>
+
+  <section>
+    <h2>Co dostaneš</h2>
+    <p class="sub">Jen nastavení systému a configu. Žádné zásahy do hry, žádné cheaty.</p>
+    <div class="grid">
+      <div class="card"><h3>Jedno kliknutí</h3><p class="desc">Přehledné okno s tweaky a popisem u každého. Víš přesně, co se změní.</p></div>
+      <div class="card"><h3>Vrátit zpět</h3><p class="desc">Původní hodnoty se ukládají. Jedním tlačítkem vrátíš registr, plán napájení i config hry.</p></div>
+      <div class="card"><h3>Bod obnovení</h3><p class="desc">Před změnami si můžeš vytvořit bod obnovení Windows pro jistotu.</p></div>
+    </div>
+  </section>
+
+  <section id="ceny">
+    <h2>Vyber si profil</h2>
+    <p class="sub">Tři verze podle toho, jak silný máš počítač.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="tag">Slabší PC</div>
+        <h3>LowPC</h3>
+        <div class="price">99 Kč <small>jednorázově</small></div>
+        <p class="desc">Pro starší a slabší počítače.</p>
+        <ul>
+          <li>Nejnižší grafika ve Fortnite</li>
+          <li>Vypnuté efekty a průhlednost Windows</li>
+          <li>Zákaz aplikací na pozadí</li>
+          <li>Plán napájení Vysoký výkon</li>
+          <li>Čištění dočasných souborů</li>
+        </ul>
+        <a class="btn ghost" href="https://discord.gg/TVUJ-ODKAZ">Koupit na Discordu</a>
+      </div>
+      <div class="card pop">
+        <div class="tag">Nejoblíbenější</div>
+        <h3>Lite</h3>
+        <div class="price">149 Kč <small>jednorázově</small></div>
+        <p class="desc">Bezpečné základní ladění pro většinu hráčů.</p>
+        <ul>
+          <li>Game Mode a vypnuté nahrávání</li>
+          <li>Lehčí grafika (stíny, efekty)</li>
+          <li>Vypnutá akcelerace myši</li>
+          <li>Nižší síťové omezování</li>
+          <li>Plán napájení Vysoký výkon</li>
+        </ul>
+        <a class="btn" href="https://discord.gg/TVUJ-ODKAZ">Koupit na Discordu</a>
+      </div>
+      <div class="card">
+        <div class="tag">Maximum</div>
+        <h3>Insane</h3>
+        <div class="price">249 Kč <small>jednorázově</small></div>
+        <p class="desc">Vše pro co nejvyšší výkon.</p>
+        <ul>
+          <li>Vše z Lite a LowPC</li>
+          <li>Plán Ultimate Performance</li>
+          <li>Vypnutý Power Throttling</li>
+          <li>Priorita aktivní hry</li>
+          <li>Hardware GPU Scheduling</li>
+        </ul>
+        <a class="btn ghost" href="https://discord.gg/TVUJ-ODKAZ">Koupit na Discordu</a>
+      </div>
+    </div>
+    <p class="note">Výsledek závisí na tvém počítači. Nic neslibujeme, ale vše jde bezpečně vrátit zpět.</p>
+  </section>
+
+  <section>
+    <h2>Jak to funguje</h2>
+    <p class="sub">Po zakoupení dostaneš ZIP se souborem fps_boost.exe.</p>
+    <ol class="steps">
+      <li>Rozbal ZIP a spusť <b>fps_boost.exe</b>.</li>
+      <li>Pokud Windows ukáže modré okno, klikni na <b>Další informace → Přesto spustit</b>.</li>
+      <li>Potvrď práva správce a vyber profil.</li>
+      <li>Klikni na <b>Aplikovat</b> a restartuj PC.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Časté otázky</h2>
+    <p class="sub"></p>
+    <details><summary>Je to bezpečné? Můžu být zabanovaný?</summary><p>Aplikace mění jen nastavení Windows a config soubor Fortnite. Do hry ani do Easy Anti-Cheat nezasahuje a nedává žádnou výhodu nad ostatními hráči.</p></details>
+    <details><summary>Proč Windows ukazuje varování?</summary><p>Aplikace není digitálně podepsaná, což stojí peníze. Windows proto zobrazí obecné varování u každého nepodepsaného programu.</p></details>
+    <details><summary>Jde to vrátit zpět?</summary><p>Ano. Tlačítko Vrátit zpět obnoví původní nastavení registru, plán napájení i config Fortnite. Nevrátí jen smazané dočasné soubory.</p></details>
+    <details><summary>Kolik FPS získám?</summary><p>Záleží na tvém PC. Největší rozdíl poznají slabší počítače a hráči s mnoha programy na pozadí.</p></details>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 FPS Boost · Není spojeno s Epic Games ani Fortnite.</div>
+</footer>
+</body>
+</html>
